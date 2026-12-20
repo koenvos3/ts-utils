@@ -1,0 +1,6 @@
+# koenvos3/ts-utils
+node_modules/
+dist/
+coverage/
+.direnv/
+.DS_Store
